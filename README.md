@@ -2,7 +2,7 @@
 데이터・AI 엔지니어로 지원하며 만든 개인 포트폴리오 사이트입니다.
 이력서, 경력기술서, 자기소개서, 종합 포트폴리오를 웹에서 보고 PDF·Word·PPT로 받을 수 있습니다.
 
-🔗 사이트: <https://jhoney.jobability.co.kr/>
+🔗 사이트: <https://gemjh.github.io/j.honey/>
 
 ## 볼 수 있는 내용
 - **이력서 · 경력기술서**: 웹에서 보기, PDF 받기
